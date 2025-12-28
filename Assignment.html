@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta charset="utf-8">
+    <title>Εταιρεία Demo - Επίσημη Ιστοσελίδα</title>
+	
+    
+<style>
+
+    body { 
+		font-family: Arial, sans-serif; 
+		line-height: 1.6; 
+		background-color: #7ee69df8;
+		background-image: url("forest.jpg");
+		
+
+	  }
+	h2 { 
+		color: #039861;
+	 }
+	p {
+		 margin-bottom: 1rem; 
+		}
+	
+	
+	
+	ul { 
+		padding-left: 1.5rem; 
+	}
+	nav a {
+		 color: #fff; 
+		 text-decoration: none;
+		}
+
+	
+	
+
+	button{
+		background: #039861;
+        color: #fff;
+        border: 0; 
+        padding: .5rem 1rem; 
+        cursor: pointer;
+        border-radius: 20px;
+	}
+
+	button:hover{
+        background: #7ee69df8; 
+		
+	}
+	
+	.wel{
+		background-color: #037749;
+		text-align: center;
+		color: #fff;
+		border-radius: 1rem;
+		border: 1px solid #ddd;
+		margin: 1.2rem;
+		box-sizing: border-box;
+		
+	    
+	}
+	.wel h2{
+		color: #fff;
+		font-style: oblique;
+	}
+
+
+
+	
+	
+	section { 
+	
+		background: #fff;
+		border: 1px solid #ddd;
+		margin: 1rem auto;
+		padding: 1rem 1.5rem;
+	    width: 90%;
+		box-sizing: border-box;
+		opacity: 0.8;
+	}
+
+
+	.container{
+		background-color: #fff;
+		display: flex;
+		justify-content: space-around;
+		flex-direction: row;
+		margin: 1rem auto;
+		border: 1px solid #ddd;
+		width: 90%;
+		opacity: 0.8;
+	}
+
+	#vision{
+		width: 30%;
+		box-sizing: border-box;
+		margin: 0;
+	}
+
+	#mission{
+		width: 30%;
+		box-sizing: border-box;
+		margin: 0;
+	}
+	
+		
+
+	header {
+		background: #037749;
+		color: #fff;
+		padding: 1rem;
+		text-align: left;
+	
+	}
+
+	footer{ 
+		margin-top: 20px;
+	}
+	
+	 
+	
+	.bsc {
+		display: inline-block;
+		background: #145a86;
+		color: #fff;
+		padding: .5rem 1rem;
+		text-decoration: none;
+		border-radius: 4px;
+		margin-top: 0.5rem;
+	}
+	
+	.bsc:hover {
+		background: #0f4c70;
+	}
+
+	.prm{
+		display: inline-block;
+		background: #145a86;
+		color: #fff;
+		padding: .5rem 1rem;
+		text-decoration: none;
+		border-radius: 4px;
+		margin-top: 0.5rem;
+
+	}
+	.prm:hover {
+		background: #0f4c70;
+	}
+
+	.pr{
+		display: inline-block;
+		background: #145a86;
+		color: #fff;
+		padding: .5rem 1rem;
+		text-decoration: none;
+		border-radius: 4px;
+		margin-top: 0.5rem;
+    }
+	.pr:hover{
+		background: #0f4c70
+	}
+
+	
+	.back-to-top {
+		position: fixed;
+		bottom: 20px;
+		right: 20px;
+		background: #039861;
+		color: #fff;
+		padding: .5rem .75rem;
+		text-decoration: none;
+		border-radius: 10px;
+		font-size: 0.9rem;
+		opacity: 0.8;
+	}
+	
+	.back-to-top:hover {
+	opacity: 1;
+	background: #039861;
+	}
+
+	
+	header {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		z-index: 1000;
+		transition: transform .8s ease; 
+	}
+	footer{
+		background: #039861;
+		color: #fff;
+		text-align: center;
+		padding: 1rem;
+		margin-top: 20px;
+
+	}
+	body {
+		padding-top: 135px; 
+	}
+	section {
+		scroll-margin-top: 160px; 
+	} 
+
+    .header--hidden {
+		transform: translateY(-100%); 
+	}
+
+</style> 
+	
+  </head>
+  <body>
+    <header id="top">
+      <h1>AI-Advisor</h1>
+      <nav>
+        <button><a href="#about">Σχετικά</a></button>
+        <button><a href="#services">Υπηρεσίες</a></button>
+        <button><a href="#vision">Όραμα</a></button>
+        <button><a href="#mission">Αποστολή</a></button> 
+		<button><a href="#subscription"> Συνδρομές</a></button>
+		<button><a href="#video">Παρουσίαση</a></button>
+      </nav>
+    </header>
+	
+  
+  
+  <div class="wel">
+	<div id="welcome">
+	<h2>Το μέλλον των επιχειρήσεων είναι εδώ</h2>
+	</div>
+	
+  </div>
+
+
+  <section id="about">
+    <h2>Σχετικά με εμάς</h2>
+	 
+    <p>Είμαστε μια σύγχρονη AI υπηρεσία συμβουλευτικής επιχειρήσεων, σχεδιασμένη για να βοηθά εταιρείες να λαμβάνουν καλύτερες αποφάσεις, πιο γρήγορα και πιο έξυπνα.
+       Συνδυάζουμε τεχνητή νοημοσύνη, δεδομένα και επιχειρησιακή στρατηγική για να προσφέρουμε πρακτικές λύσεις σε πραγματικά προβλήματα. Η πλατφόρμα μας αναλύει πληροφορίες, εντοπίζει ευκαιρίες και προτείνει ενέργειες που βελτιώνουν την απόδοση, μειώνουν το ρίσκο και ενισχύουν την ανάπτυξη.
+       Δεν αντικαθιστούμε τον άνθρωπο σύμβουλο — τον εξελίσσουμε. Η AI μας λειτουργεί ως ένας διαρκώς διαθέσιμος σύμβουλος επιχειρήσεων, προσαρμοσμένος στις ανάγκες κάθε οργανισμού, από startups μέχρι καθιερωμένες εταιρείες.
+       Πιστεύουμε ότι η σωστή στρατηγική δεν πρέπει να είναι προνόμιο λίγων. Στόχος μας είναι να κάνουμε τη γνώση, την ανάλυση και τη λήψη αποφάσεων προσβάσιμες σε κάθε επιχείρηση.</p>
+  </section>
+
+  <section id="services">
+    <h2>Υπηρεσίες</h2>
+	<p>Η πλατφόρμα μας λειτουργεί ως ένας έξυπνος σύμβουλος επιχειρήσεων, 
+		αξιοποιώντας τεχνητή νοημοσύνη για να υποστηρίζει τη στρατηγική, 
+		τη λήψη αποφάσεων και τη συνολική ανάπτυξη της εταιρείας σας.</p>
+    <ul>
+      <li>AI Συμβουλευτική Στρατηγικής</li>
+      <li>Ανάλυση Δεδομένων &amp; Επιχειρηματική Ευφυΐα</li>
+      <li>Υποστήριξη Λήψης Αποφάσεων</li>
+	  <li>Βελτιστοποίηση Λειτουργιών</li>
+	  <li>Προβλέψεις &amp; Σενάρια Ανάπτυξης</li>
+	  <li>Προσαρμοσμένες AI Λύσεις</li>
+    </ul>
+  </section>
+
+<div class="container">
+ <div id="vision">
+    <h2>Όραμα</h2>
+    <p>Θέλουμε να δημιουργήσουμε έναν κόσμο όπου κάθε επιχείρηση έχει έναν έξυπνο, αξιόπιστο σύμβουλο δίπλα της, 24/7.</p>
+ </div>
+
+ <div id="mission">
+    <h2>Αποστολή</h2>
+    <p> Δίνουμε στις επιχειρήσεις τη δύναμη να σκέφτονται στρατηγικά και να κινούνται με σιγουριά, αξιοποιώντας την τεχνητή νοημοσύνη.</p> 
+ </div>
+</div>
+
+<section id="subscription">
+	<h1>Συνδρομές</h1>
+ 
+	<h2>Basic</h2>
+	<ul>
+		<li>Πρόσβαση σε βασική ανάλυση δεδομένων</li>
+		<li>Προτάσεις για απλές στρατηγικές βελτίωσης</li>
+		<li>1 AI report ανά μήνα</li>
+		<li>Email υποστήριξη</li>
+	</ul>
+	<a href="Basic.html" class="bsc"><strong>120$/Mηνα</strong></a>
+
+
+<h2>Premium</h2>
+ <ul>
+	<li>Όλα τα χαρακτηριστικά του Basic</li>
+	<li>Προηγμένη ανάλυση αγοράς & ανταγωνισμού</li>
+	<li>4 AI reports ανά μήνα</li>
+	<li>Πρόσβαση σε dashboards σε πραγματικό χρόνο</li>
+	<li>Priority email & chat υποστήριξη</li>
+ </ul>
+ <a href="Premium.html" class="prm"><strong>430$/Μήνα</strong></a>
+ 
+
+ <h2>Pro</h2>
+  <ul>
+	<li>Όλα τα χαρακτηριστικά του Premium</li>
+	<li>Προσαρμοσμένη στρατηγική ανάπτυξης & βελτιστοποίηση διαδικασιών</li>
+	<li>Απεριόριστα AI reports & προβλέψεις</li>
+	<li>Προσωπικός AI σύμβουλος 24/7</li>
+	<li>Εκπαίδευση ομάδας & workshops</li>
+	<li>Προτεραιότητα υποστήριξης & consulting calls</li>
+  </ul>
+  <a href="Pro.html" class="pr"><strong>910$/Μήνα</strong></a>
+
+</section>
+</div>
+
+<section id="video">
+<h1>Παρουσίαση</h1>
+<iframe width="1000" height="500"
+  src="https://www.youtube.com/live/-UBV7LMchJc?si=adni-LPRn36BhXvu"
+  allowfullscreen>
+</iframe>
+</section>
+<footer>
+    <small>&copy; 2025 Εταιρεία Demo — Όλα τα δικαιώματα διατηρούνται.</small>
+</footer>
+ 
+  
+<a href="#" class="back-to-top">⬆</a>
+<script>
+ let lastY = window.scrollY;
+ const header =document.querySelector("header");
+ window.addEventListener('scroll', () => {
+ const y = window.scrollY; 
+ const goingDown = y > lastY;
+if (y > 100 && goingDown) {
+	header.classList.add("header--hidden")
+	 
+}else{
+
+	header.classList.remove("header--hidden")
+
+    
+}
+
+lastY = y;
+});
+
+ 
+</script>
+<script>
+
+</script>
+
+ </body>
+  
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta charset="utf-8">
+    <title>Εταιρεία Demo - Επικοινωνία</title>
+    <style>
+      body { 
+         font-family: Arial, sans-serif;
+         line-height: 1.6; 
+         color: #222; 
+         background-color:  #7ee69df8;
+         margin: 0 5px;
+         }
+
+       h1 { 
+        color: #fff; 
+    } 
+	  h2 { 
+        color: #039861; 
+    }
+      p { 
+        margin-bottom: 1rem; 
+    }
+      
+ 
+    
+
+      
+      header { 
+        background: #039861; 
+        color: #fff;
+        padding: 1rem; 
+    }
+    
+     img {
+		 float: right;
+		 margin: 0 0 1rem 1rem;
+		 padding: 0.25rem;
+	}
+    
+     
+
+     .container {
+         background: #fff; 
+         border: 1px solid #ddd; 
+         margin: 1rem auto; 
+         padding: 1rem 1.5rem; 
+         width: 90%; 
+         box-sizing: border-box; 
+        }
+
+      
+      form { 
+        max-width: 640px; 
+    }
+      label { 
+         display: inline-block;
+         margin-bottom:0.25rem; 
+         font-weight: 600; 
+        }
+
+      input[type="text"], input[type="email"], input[type="card"],input[type="name"],input[type="date"],input[type="cvv"]{
+        display: flex;
+        width: 100%;
+        padding: .5rem; 
+        border: 1px solid #ccc; 
+        box-sizing: border-box;
+      }
+
+      
+      .actions { 
+        margin-top: 0.75rem; 
+    }
+      button {
+        background: #039861;
+        color: #fff;
+        border: 0; 
+        padding: .5rem 1rem; 
+        cursor: pointer;
+        border-radius: 20px;
+      }
+      button:hover{ 
+        background: #7ee69df8; 
+    }
+      footer { 
+        background: #039861; 
+        color: #fff; 
+        padding: 1rem; 
+        margin-top: 20px; 
+        text-align: center; 
+    }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>AI-Advisor</h1>
+    </header>
+    <h2><strong>Πακέτο Pro</strong></h2>
+
+    <div class="container">
+      <img src="card.png" >
+      <h2 id="contact">Στοιχεία</h2>
+      <form action="text">
+        
+        <p>
+          <label for="name">Όνομα</label>
+          <input type="text" required>
+        </p>
+        <p>
+          <label for="email">Email</label>
+          <input type="email" required>
+        </p>
+        <p>
+          <h2>Πληρωμή</h2>
+          <label>Αριθμός Κάρτας</label>
+          <input type="card">
+          <label >Όνομα Κατόχου</label>
+          <input type="name">
+          <label>Ημερομηνια Λήψης</label>
+          <input type="date">
+          <label>CVV</label>
+          <input type="cvv">
+          
+          
+        </p>
+        <p>
+          <label><input type="checkbox" name="agree" required> Αποδέχεστε τους όρους</label>
+        </p>
+        <div class="subre">
+          <button type="submit">Πληρωμή</button>
+          <button type="reset">Καθαρισμός</button>
+          <a href="Assignment.html" style="margin-left:.5rem;"><button type="button"> Επιστροφή</button></a>
+        </div>
+      </form>
+    </div>
+
+    <footer>
+      <small>&copy; 2025 Εταιρεία Demo — Όλα τα δικαιώματα διατηρούνται.</small>
+    </footer>
+    <script>
+      const form= document.addEventListener("submit");
+    </script>
+  </body>
+</html>
